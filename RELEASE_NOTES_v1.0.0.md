@@ -4,6 +4,9 @@ The first documented release includes four photo layouts, fourteen optional bord
 
 ## Highlights
 
+- Individually credited Pexels pose photos and an original curtain illustration
+- Three screenshots in the README
+
 - Browser-based capture and strip composition
 - WebP artwork and shared decorations
 - Keyboard-accessible leave confirmation

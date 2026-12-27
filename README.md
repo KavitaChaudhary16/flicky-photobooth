@@ -6,7 +6,13 @@ A browser photobooth for creating personalized photo strips. Choose a layout and
 
 ## Screenshots and demo
 
-The live demo is available through the link above. Screenshots or a short demo GIF can be added to `docs/` and linked here when available.
+The live demo is available through the link above.
+
+![Flicky start screen](docs/start.png)
+
+| Choose a layout                      | Choose pose guides                |
+| ------------------------------------ | --------------------------------- |
+| ![Layout selection](docs/layout.png) | ![Pose selection](docs/poses.png) |
 
 ## Features
 
@@ -87,7 +93,7 @@ The production site is hosted on Vercel. To deploy a new copy, import the reposi
 
 ## Future improvements
 
-- Add verified artwork credits and a demo gallery.
+- Expand the demo gallery with mobile screenshots.
 - Add automated browser tests for the selection and export flow.
 - Explore additional layouts and accessible camera controls.
 
