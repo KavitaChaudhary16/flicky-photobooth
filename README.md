@@ -2,7 +2,7 @@
 
 A browser based photobooth for creating personalized photo strips. Flicky combines pose inspiration, decorative borders, and live camera capture in a simple, guided experience.
 
-**[Open the live photobooth](https://photobooth-lyart-one.vercel.app/)** · [View source on GitHub](https://github.com/KavitaChaudhary16/photobooth)
+**[Open the live photobooth](https://photobooth-lyart-one.vercel.app/)** · [View source on GitHub](https://github.com/KavitaChaudhary16/flicky-photobooth)
 
 ## Features
 
@@ -26,7 +26,7 @@ A browser based photobooth for creating personalized photo strips. Flicky combin
 The project uses HTML, CSS, and JavaScript and needs no build step. A modern browser and a local web server are required for camera access.
 
 ```sh
-git clone https://github.com/KavitaChaudhary16/photobooth.git
+git clone https://github.com/KavitaChaudhary16/flicky-photobooth.git
 cd photobooth
 python -m http.server 8000
 ```
