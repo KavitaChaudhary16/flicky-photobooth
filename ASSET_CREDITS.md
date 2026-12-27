@@ -1,31 +1,14 @@
 # Artwork credits
 
-The MIT license covers project code and the original curtain SVG. The photos below are provided under the [Pexels License](https://www.pexels.com/license/), which permits free use and modification subject to its terms. The photos were resized and converted to WebP. No endorsement by the people pictured is implied.
+The MIT license applies to the project code. It does not establish rights to third-party photographs, illustrations, trademarks, or fonts.
 
-| File          | Photo and source                                                                                                                                                                  | Photographer             | Permission                                        |
-| ------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------ | ------------------------------------------------- |
-| `solo-1.webp` | [Woman Posing in Studio](https://www.pexels.com/photo/woman-posing-in-studio-20167682/)                                                                                           | Daniel Neves Cotta       | [Pexels License](https://www.pexels.com/license/) |
-| `solo-2.webp` | [Portrait of Woman with Colorful Hair in a Studio](https://www.pexels.com/photo/portrait-of-woman-with-colorful-hair-in-a-studio-22696303/)                                       | Andy Jorgensen           | [Pexels License](https://www.pexels.com/license/) |
-| `solo-3.webp` | [Dynamic Studio Portrait with Colorful Lighting](https://www.pexels.com/photo/dynamic-studio-portrait-with-colorful-lighting-31674660/)                                           | Moisés Fonseca           | [Pexels License](https://www.pexels.com/license/) |
-| `solo-4.webp` | [A Man Posing at the Camera](https://www.pexels.com/photo/a-man-posing-at-the-camera-12077433/)                                                                                   | Александр Романов        | [Pexels License](https://www.pexels.com/license/) |
-| `solo-5.webp` | [Portrait of Handsome Man in Studio](https://www.pexels.com/photo/portrait-of-handsome-man-in-studio-10106996/)                                                                   | antonio fernandez        | [Pexels License](https://www.pexels.com/license/) |
-| `solo-6.webp` | [Man on a Fashion Shoot in Studio](https://www.pexels.com/photo/man-on-a-fashion-shoot-in-studio-15529124/)                                                                       | Aliakbar Nosrati         | [Pexels License](https://www.pexels.com/license/) |
-| `solo-7.webp` | [Handsome Man Posing](https://www.pexels.com/photo/handsome-man-posing-20841161/)                                                                                                 | Rizwan Aslam             | [Pexels License](https://www.pexels.com/license/) |
-| `solo-8.webp` | [Stylish Portrait of Man in Trendy Fashion Studio](https://www.pexels.com/photo/stylish-portrait-of-man-in-trendy-fashion-studio-30720847/)                                       | Hans Abdallah            | [Pexels License](https://www.pexels.com/license/) |
-| `duo-1.webp`  | [Two Men Posing in a Studio](https://www.pexels.com/photo/two-men-posing-in-a-studio-4611667/)                                                                                    | Anna Shvets              | [Pexels License](https://www.pexels.com/license/) |
-| `duo-2.webp`  | [Two Women Posing in a Studio](https://www.pexels.com/photo/two-women-posing-in-a-studio-18523482/)                                                                               | Abdullah Alsaibaie       | [Pexels License](https://www.pexels.com/license/) |
-| `duo-3.webp`  | [Stylish Couple in Colorful Studio Lighting](https://www.pexels.com/photo/stylish-couple-in-colorful-studio-lighting-36512895/)                                                   | Daniil Kondrashin        | [Pexels License](https://www.pexels.com/license/) |
-| `duo-4.webp`  | [Playful Female Friends Posing in Studio](https://www.pexels.com/photo/playful-female-friends-posing-in-studio-28639012/)                                                         | Jimmy Elizarraras        | [Pexels License](https://www.pexels.com/license/) |
-| `duo-5.webp`  | [Vibrant Portrait of Two People in Vintage Style](https://www.pexels.com/photo/vibrant-portrait-of-two-people-in-vintage-style-37782214/)                                         | Andrea Sofia Torres      | [Pexels License](https://www.pexels.com/license/) |
-| `duo-6.webp`  | [Smiling Couple Posing in Studio Portrait](https://www.pexels.com/photo/smiling-couple-posing-in-studio-portrait-31530220/)                                                       | Oliver Dohrn             | [Pexels License](https://www.pexels.com/license/) |
-| `duo-7.webp`  | [Fine Looking Men Posing Together](https://www.pexels.com/photo/fine-looking-men-posing-together-5137157/)                                                                        | Fritz dela Cruz          | [Pexels License](https://www.pexels.com/license/) |
-| `trio-1.webp` | [Group of Men Standing Beside Each Other while Looking at the Camera](https://www.pexels.com/photo/group-of-men-standing-beside-each-other-while-looking-at-the-camera-12861924/) | Jacob Yavin              | [Pexels License](https://www.pexels.com/license/) |
-| `trio-2.webp` | [Low-Angle Shot of Three People Posing](https://www.pexels.com/photo/low-angle-shot-of-three-people-posing-6069766/)                                                              | cottonbro studio         | [Pexels License](https://www.pexels.com/license/) |
-| `trio-3.webp` | [Stylish Trio Posing in Modern Fashion](https://www.pexels.com/photo/stylish-trio-posing-in-modern-fashion-29927272/)                                                             | Mohammed Hassan          | [Pexels License](https://www.pexels.com/license/) |
-| `trio-4.webp` | [Portrait of Three Confident Young Women in Studio](https://www.pexels.com/photo/portrait-of-three-confident-young-women-in-studio-31098791/)                                     | Sylo Mkaleh              | [Pexels License](https://www.pexels.com/license/) |
-| `trio-5.webp` | [Elegant Portrait of Three People in Traditional Attire](https://www.pexels.com/photo/elegant-portrait-of-three-people-in-traditional-attire-32525464/)                           | Abdulkadir muhammad sani | [Pexels License](https://www.pexels.com/license/) |
-| `trio-6.webp` | [Three People Taking a Selfie](https://www.pexels.com/photo/three-people-taking-a-selfie-5622554/)                                                                                | Gustavo Fring            | [Pexels License](https://www.pexels.com/license/) |
+| Artwork                          | Files                                      | Source and permission |
+| -------------------------------- | ------------------------------------------ | --------------------- |
+| Solo pose guides                 | `images/solo-1.webp` through `solo-8.webp` | Not yet verified      |
+| Duo pose guides and start photos | `images/duo-1.webp` through `duo-7.webp`   | Not yet verified      |
+| Trio pose guides                 | `images/trio-1.webp` through `trio-6.webp` | Not yet verified      |
+| Curtain                          | `images/curtain.webp`                      | Not yet verified      |
 
-`curtain.svg` was drawn for Flicky Photobooth using vector gradients and is included under the project’s MIT license.
+Before redistributing the artwork, check the original source, creator, usage terms, and any required attribution for each asset. Replace assets without suitable permission. Add the verified creator names, source links, licenses, and required credit text here.
 
-Google Fonts are loaded separately under their respective font licenses.
+Fonts are requested from Google Fonts. Each font is governed by its own license.
