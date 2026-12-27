@@ -1,56 +1,100 @@
 # Flicky Photobooth
 
-A browser based photobooth for creating personalized photo strips. Flicky combines pose inspiration, decorative borders, and live camera capture in a simple, guided experience.
+A browser photobooth for creating personalized photo strips. Choose a layout and pose guides, capture photos with your camera, and download a finished PNG.
 
-**[Open the live photobooth](https://photobooth-lyart-one.vercel.app/)** · [View source on GitHub](https://github.com/KavitaChaudhary16/flicky-photobooth)
+[Open the live photobooth](https://photobooth-lyart-one.vercel.app/) · [GitHub repository](https://github.com/KavitaChaudhary16/flicky-photobooth)
+
+## Screenshots and demo
+
+The live demo is available through the link above. Screenshots or a short demo GIF can be added to `docs/` and linked here when available.
 
 ## Features
 
-- Four layouts for strips with one to four photos
-- Fourteen border styles, plus a no border option
+- Four layouts for one to four photos
+- Fourteen border styles and a no-border option
 - Solo, duo, and trio pose guides
-- Live camera preview with a three second countdown
-- Individual photo review and retakes
-- Animated strip preview and high resolution PNG download
+- Live camera preview, countdown, and individual retakes
+- Animated strip preview and high-resolution PNG export
 
-## How to use
+## Tech stack
 
-1. Open the [live photobooth](https://photobooth-lyart-one.vercel.app/) and select **START**.
-2. Choose a layout and an optional border.
-3. Select pose guides for the photo slots.
-4. Allow camera access, take each photo, and select **Looks Good** or retry.
-5. Download the finished strip or select **ONE MORE** to start again.
+| Technology       | Purpose                                        |
+| ---------------- | ---------------------------------------------- |
+| HTML and CSS     | Screens, responsive positioning, and animation |
+| JavaScript       | Session flow and interactions                  |
+| Canvas API       | Photo capture and PNG composition              |
+| MediaDevices API | Camera access                                  |
+| Web Audio API    | Countdown and shutter sounds                   |
 
 ## Run locally
 
-The project uses HTML, CSS, and JavaScript and needs no build step. A modern browser and a local web server are required for camera access.
-
 ```sh
 git clone https://github.com/KavitaChaudhary16/flicky-photobooth.git
-cd photobooth
+cd flicky-photobooth
 python -m http.server 8000
 ```
 
 Open [http://localhost:8000](http://localhost:8000). On Windows, `py -m http.server 8000` also works if Python is installed. Press `Ctrl+C` to stop the server.
 
-Camera access requires HTTPS or localhost. If the camera does not open, check the browser's camera permission and whether another application is using it. Google Fonts are used when available, with local fallback fonts.
+The camera requires HTTPS or localhost and browser permission. Google Fonts are used when available, with local fallback fonts.
+
+## Use the photobooth
+
+1. Select **START** and choose a layout and optional border.
+2. Choose pose guides for the photo slots.
+3. Allow camera access and capture each photo.
+4. Select **Looks Good** or retry the current photo.
+5. Download the strip or select **ONE MORE** to start again.
+
+## Privacy
+
+Photos are captured and composed in the browser. The project script does not upload captured photos to a server. Photos are held in the current page session until it is reset or closed. The site may request external Google Fonts resources.
 
 ## Project structure
 
 ```text
-photobooth/
-├── index.html       # Screens and controls
-├── style.css        # Layout, visual styles, and animations
-├── script.js        # Session flow, camera capture, and PNG export
-├── images/          # Start artwork, curtain, and pose guides
-├── CHANGELOG.md     # Development and release notes
-└── README.md        # Project documentation
+flicky-photobooth/
+├── index.html          # Screens and controls
+├── style.css           # Visual styles and animations
+├── decor.js            # Shared decorative SVG artwork
+├── layouts.js          # Layout, border, and pose selection
+├── camera.js           # Camera, countdown, and photo review
+├── export.js           # Strip preview and PNG export
+├── sound.js            # Web Audio effects
+├── images/             # WebP artwork and pose guides
+├── .github/workflows/  # Validation workflow
+├── LICENSE            # MIT license for project code
+├── ASSET_CREDITS.md   # Artwork provenance and rights status
+├── CHANGELOG.md       # Release history
+└── README.md          # Project documentation
 ```
+
+## Development and validation
+
+The site runs without a build step. For development checks, install Node.js 22 or later and run
+
+```sh
+npm install
+npm run validate
+npm run format:check
+```
+
+Use `npm run format` to format the source files.
 
 ## Deployment
 
-The production site is hosted on Vercel at [photobooth-lyart-one.vercel.app](https://photobooth-lyart-one.vercel.app/). The repository is connected to the Vercel project through GitHub. For a new deployment, import the repository into Vercel using the **Other** preset and the repository root. No build command is needed.
+The production site is hosted on Vercel. To deploy a new copy, import the repository using the **Other** preset and select the repository root. No build command is needed.
 
-## Release notes
+## Future improvements
 
-See [CHANGELOG.md](CHANGELOG.md) for changes and release notes.
+- Add verified artwork credits and a demo gallery.
+- Add automated browser tests for the selection and export flow.
+- Explore additional layouts and accessible camera controls.
+
+## Author
+
+Kavita Chaudhary · [GitHub](https://github.com/KavitaChaudhary16)
+
+## License and credits
+
+Project code is available under the [MIT License](LICENSE). Artwork rights may differ. See [ASSET_CREDITS.md](ASSET_CREDITS.md) for the current provenance status.

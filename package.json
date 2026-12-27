@@ -1,0 +1,19 @@
+{
+  "name": "flicky-photobooth",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A browser-based photobooth",
+  "scripts": {
+    "lint:html": "html-validate index.html",
+    "lint:css": "stylelint style.css",
+    "lint:js": "node tools/check-js.cjs",
+    "validate": "npm run lint:html && npm run lint:css && npm run lint:js",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "html-validate": "^9.0.0",
+    "prettier": "^3.0.0",
+    "stylelint": "^16.0.0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "rules": {
+    "doctype-html": "error",
+    "no-dup-id": "error",
+    "close-order": "error",
+    "element-required-attributes": "error"
+  }
+}
